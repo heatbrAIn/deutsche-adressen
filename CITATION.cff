@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Bitte zitiere den Datensatz mit diesen Angaben."
+type: dataset
+title: "Deutsche Adressen – Adresskoordinaten Deutschland"
+abstract: >-
+  Adresspunkte aller 16 Bundesländer einschließlich Bayern aus der
+  basemap.de, mit Gemeindeschlüssel und -name (VG25) und zerlegter
+  Hausnummer, als GeoJSON je Bundesland und GeoParquet für Deutschland.
+authors:
+  - name: heatbrAIn GmbH
+  - given-names: Luis
+    family-names: Blanco
+  - given-names: Philip
+    family-names: Groesdonk
+license: CC-BY-4.0
+version: v2026.12
+date-released: 2026-12-14
+repository-code: "https://github.com/heatbrAIn/deutsche-adressen"
+url: "https://www.heatbrain.eu/open-data"
+keywords:
+  - Hauskoordinaten
+  - Adressen
+  - open data
+  - basemap.de
+  - Geodaten
